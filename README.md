@@ -60,7 +60,24 @@ Once the CLI is installed, navigate to the directory and run:
    runme run generate-agent-config
    ```
 
----
-
 ## 🔑 Prerequisites for Kiro CLI
 The last steps of the playbook run commands using `kiro-cli`. Make sure you have the Kiro toolchain installed or active in your environment before executing those blocks.
+
+### Setting up Python venv for Kiro CLI
+To run the Kiro CLI commands within the playbook, set up your Python virtual environment:
+
+1. **Create and Activate venv**:
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+2. **Install Kiro CLI toolchain**:
+   If you have the Kiro CLI package locally, install it in editable mode:
+   ```bash
+   pip install -e /path/to/kiro_credit_router_project
+   ```
+3. **Verify Installation**:
+   Ensure `kiro-cli` is accessible in the active terminal session:
+   ```bash
+   kiro-cli --help
+   ```
